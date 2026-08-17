@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Secrets / local environment
+.env
+.env.*
+*.key
+*.pem
+
+# Generated rollback manifests
+rename_manifest_*.json
+
+# Audio/media files should not be committed
+*.mp3
+*.m4a
+*.aac
+*.wav
+*.flac
+*.ogg
+*.opus
+*.mp4
+*.mkv
+*.webm
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
